@@ -7,7 +7,7 @@ car|Lada Priora|Lada_Priora.frlcar|cars/Lada_Priora.frlcar
 info|Lada Priora|photos/priora.jpg|Lada Priora branco, rebaixado
 map|CPM City|level18|https://github.com/mzjunin/cpmcity-mods/releases/download/mapas/level18.enc
 map|CPM City|sharedassets18.assets.split0|https://github.com/mzjunin/cpmcity-mods/releases/download/mapas/sharedassets18.assets.split0.enc
-info|CPM City|photos/cpm_city.jpg|Mapa de cidade (substitui o Kansai)
+info|CPM City|photos/cpm_city.jpg|City map (replaces Kansai)
 theme|Neon|neon.frltheme|themes/neon.frltheme
 info|Neon|-|Rosa e verde neon
 theme|Floresta|floresta.frltheme|themes/floresta.frltheme
